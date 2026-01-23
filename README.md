@@ -1,4 +1,4 @@
-<img width="2311" height="94" alt="image" src="https://github.com/user-attachments/assets/d3fe388c-f274-4851-bea3-12278e69adb7" /># Early Stroke Detection
+# Early Stroke Detection
 ## Problem Statement
 Stroke is a leading cause of death and long-term disability worldwide, often linked to preventable health and lifestyle factors. Early identification of at-risk individuals is crucial, but the roles of factors like age, hypertension, heart disease, glucose levels, and smoking are not fully understood. 
 
